@@ -1,0 +1,47 @@
+{
+  "checkpoint": "checkpoints/ckpt_epoch_3.pt",
+  "val_loss": 0.3149431681852076,
+  "val_perplexity": 1.3701814388464464,
+  "samples": [
+    {
+      "index": 1,
+      "prompt": "How much does this house sell for",
+      "setting": "temp=0.5",
+      "generated_text": "How much does this house sell for to the nearest dollar?\n\n\nNeighborhood: NAmes\nLotArea: 9000\nOverallQual: 6\nYearBuilt: 1956\nYearRemod",
+      "temperature": 0.5,
+      "top_k": null
+    },
+    {
+      "index": 2,
+      "prompt": "Neighborhood: CollgCr",
+      "setting": "temp=1.0 (default)",
+      "generated_text": "Neighborhood: CollgCr\nLotArea: 10900\nOverallQual: 6\nYearBuilt: 1977\nYearRemodAdd: 1977\nGrLivArea: 1392\nTotalBsmtSF: 689\nF",
+      "temperature": 1.0,
+      "top_k": null
+    },
+    {
+      "index": 3,
+      "prompt": "OverallQual: 8\nYearBuilt: 2005",
+      "setting": "temp=1.5",
+      "generated_text": "OverallQual: 8\nYearBuilt: 2005\nYearRemodAdd: 2005\nGrLivArea: 1959\nTotalBsmtSF: 1088\nFullBath: 2\nHalfBath: 1\nBedroomAbvGr: 3\nKitche",
+      "temperature": 1.5,
+      "top_k": null
+    },
+    {
+      "index": 4,
+      "prompt": "Sale price",
+      "setting": "temp=1.0, top_k=50",
+      "generated_text": "Sale price $128500.00\n---\nHow much does this house sell for to the nearest dollar?\n\n\nNeighborhood: OldTown\nLot",
+      "temperature": 1.0,
+      "top_k": 50
+    },
+    {
+      "index": 5,
+      "prompt": "Property in",
+      "setting": "temp=0.8, top_k=30",
+      "generated_text": "Property ind\n\nSale price $160000.00\n---\nHow much does this house sell for to the nearest dollar?\n\n\nNeighborhood",
+      "temperature": 0.8,
+      "top_k": 30
+    }
+  ]
+}

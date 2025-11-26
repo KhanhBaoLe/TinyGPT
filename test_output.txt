@@ -1,0 +1,17 @@
+Running test_houseitems.py
+Tokenizer type: <class 'transformers.models.gpt2.tokenization_gpt2_fast.GPT2TokenizerFast'>
+Tokenizer name_or_path: gpt2
+Tokenizer model_max_length: 1024
+Included: True
+Token count: 184
+Prompt preview:
+ How much does this house sell for to the nearest dollar?
+
+123 Example St
+Address: 123 Example St
+Neighborhood: TestVille
+Bedrooms: 3
+Bathrooms: 1.5
+Square feet: 1200
+Sample description.
+A lovely sample home. A lovely sample home. A lovely sample home. A lovely sample home. A lovely sample home. A lovely sample home. A lovely sample home. A lovely sample home. A lovely sample home. A lovely sample home. A lovely sample home. A lovely sample home. A lovely sample home. A lovely sample home. A love

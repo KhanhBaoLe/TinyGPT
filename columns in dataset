@@ -1,0 +1,82 @@
+Column Name	Description
+Id	Unique ID for each property
+MSSubClass	Identifies the type of dwelling involved in the sale
+MSZoning	Identifies the general zoning classification of the sale
+LotFrontage	Linear feet of street connected to property
+LotArea	Lot size in square feet
+Street	Type of road access to property
+Alley	Type of alley access to property
+LotShape	General shape of property
+LandContour	Flatness of the property
+Utilities	Type of utilities available
+LotConfig	Lot configuration
+LandSlope	Slope of property
+Neighborhood	Physical locations within Ames city limits
+Condition1	Proximity to various conditions
+Condition2	Proximity to various conditions (if more than one)
+BldgType	Type of dwelling
+HouseStyle	Style of dwelling
+OverallQual	Overall material and finish quality (1–10)
+OverallCond	Overall condition rating (1–10)
+YearBuilt	Original construction year
+YearRemodAdd	Remodel year (same as construction if no remodel)
+RoofStyle	Type of roof
+RoofMatl	Roof material
+Exterior1st	Exterior covering on house
+Exterior2nd	Exterior covering on house (if more than one material)
+MasVnrType	Masonry veneer type
+MasVnrArea	Masonry veneer area in square feet
+ExterQual	Exterior quality
+ExterCond	Exterior condition
+Foundation	Type of foundation
+BsmtQual	Basement height
+BsmtCond	Basement condition
+BsmtExposure	Walkout or garden level basement walls
+BsmtFinType1	Basement finished area rating
+BsmtFinSF1	Type 1 finished square feet
+BsmtFinType2	Basement finished area rating (2nd type)
+BsmtFinSF2	Type 2 finished square feet
+BsmtUnfSF	Unfinished basement square feet
+TotalBsmtSF	Total basement square feet
+Heating	Type of heating
+HeatingQC	Heating quality and condition
+CentralAir	Central air conditioning (Y/N)
+Electrical	Electrical system
+1stFlrSF	First floor square feet
+2ndFlrSF	Second floor square feet
+LowQualFinSF	Low quality finished square feet
+GrLivArea	Above grade living area square feet
+BsmtFullBath	Basement full bathrooms
+BsmtHalfBath	Basement half bathrooms
+FullBath	Full bathrooms above grade
+HalfBath	Half bathrooms above grade
+BedroomAbvGr	Bedrooms above grade
+KitchenAbvGr	Kitchens above grade
+KitchenQual	Kitchen quality
+TotRmsAbvGrd	Total rooms above grade (does not include bathrooms)
+Functional	Home functionality rating
+Fireplaces	Number of fireplaces
+FireplaceQu	Fireplace quality
+GarageType	Garage location
+GarageYrBlt	Year garage was built
+GarageFinish	Interior finish of garage
+GarageCars	Garage capacity (in car spaces)
+GarageArea	Garage size in square feet
+GarageQual	Garage quality
+GarageCond	Garage condition
+PavedDrive	Paved driveway (Y/N)
+WoodDeckSF	Wood deck area in square feet
+OpenPorchSF	Open porch area in square feet
+EnclosedPorch	Enclosed porch area in square feet
+3SsnPorch	Three season porch area in square feet
+ScreenPorch	Screen porch area in square feet
+PoolArea	Pool area in square feet
+PoolQC	Pool quality
+Fence	Fence quality
+MiscFeature	Miscellaneous feature not covered in other categories
+MiscVal	Dollar value of miscellaneous feature
+MoSold	Month sold
+YrSold	Year sold
+SaleType	Type of sale
+SaleCondition	Condition of sale
+SalePrice	Sale price in USD (Target variable)

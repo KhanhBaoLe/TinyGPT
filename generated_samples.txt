@@ -1,0 +1,91 @@
+================================================================================
+TINY GPT - GENERATED SAMPLES (REAL ESTATE DOMAIN)
+================================================================================
+
+Model Checkpoint: checkpoints/ckpt_epoch_3.pt
+Validation Loss: 0.3149
+Validation Perplexity: 1.37
+
+================================================================================
+
+Sample 1
+----------------------------------------
+Prompt: How much does this house sell for
+Setting: temp=0.5
+Generated Text:
+How much does this house sell for to the nearest dollar?
+
+
+Neighborhood: NAmes
+LotArea: 9000
+OverallQual: 6
+YearBuilt: 1956
+YearRemod
+
+================================================================================
+
+Sample 2
+----------------------------------------
+Prompt: Neighborhood: CollgCr
+Setting: temp=1.0 (default)
+Generated Text:
+Neighborhood: CollgCr
+LotArea: 10900
+OverallQual: 6
+YearBuilt: 1977
+YearRemodAdd: 1977
+GrLivArea: 1392
+TotalBsmtSF: 689
+F
+
+================================================================================
+
+Sample 3
+----------------------------------------
+Prompt: OverallQual: 8
+YearBuilt: 2005
+Setting: temp=1.5
+Generated Text:
+OverallQual: 8
+YearBuilt: 2005
+YearRemodAdd: 2005
+GrLivArea: 1959
+TotalBsmtSF: 1088
+FullBath: 2
+HalfBath: 1
+BedroomAbvGr: 3
+Kitche
+
+================================================================================
+
+Sample 4
+----------------------------------------
+Prompt: Sale price
+Setting: temp=1.0, top_k=50
+Generated Text:
+Sale price $128500.00
+---
+How much does this house sell for to the nearest dollar?
+
+
+Neighborhood: OldTown
+Lot
+
+================================================================================
+
+Sample 5
+----------------------------------------
+Prompt: Property in
+Setting: temp=0.8, top_k=30
+Generated Text:
+Property ind
+
+Sale price $160000.00
+---
+How much does this house sell for to the nearest dollar?
+
+
+Neighborhood
+
+================================================================================
+
